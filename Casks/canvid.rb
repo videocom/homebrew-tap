@@ -1,6 +1,6 @@
 cask "canvid" do
-  version "3.2.1"
-  sha256 "24959b7ca77afd55b9e77278142fc1218f4583699daaea6f907d558115f049d0"
+  version "3.2.2"
+  sha256 "c7cb0aa6f50893623d6162af0af8f34194d65f1c4e9f03b84493805cccab6863"
 
   url "https://installers.canvid.com/Canvid-v#{version}-mac.dmg"
   name "Canvid"

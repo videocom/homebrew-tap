@@ -1,6 +1,6 @@
 cask "canvid@beta" do
-  version "3.3.0-beta.1"
-  sha256 "2e6a1c2a43ec310daf87cf6abea57a5f4bffbe73c34a59f93f887c56d4343b00"
+  version "3.3.0-beta.3"
+  sha256 "cfa26fe99450786c965625935b0f761b003b942008c9f032893081ab004839a9"
 
   url "https://installers.canvid.com/Canvid%20Beta-v#{version}-mac.dmg"
   name "Canvid Beta"
